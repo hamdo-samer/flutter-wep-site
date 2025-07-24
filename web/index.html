@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <base href="$FLUTTER_BASE_HREF" />
+    <meta charset="UTF-8" />
+    <meta content="IE=Edge" http-equiv="X-UA-Compatible" />
+    <meta name="description" content="ARVZ ÇELİK YAPI" />
+
+    <!-- iOS meta tags & icons -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="ARVZ ÇELİK YAPI" />
+    <link rel="apple-touch-icon" href="icons/Icon-192.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/assets/images/logo-02.jpeg" />
+
+    <title>ARVZ ÇELİK YAPI</title>
+    <link rel="manifest" href="manifest.json" />
+
+    <!-- Loading animation styles -->
+    <style>
+      body {
+        background: #000;
+        margin: 0;
+      }
+
+      #load {
+        position: absolute;
+        width: 600px;
+        height: 36px;
+        left: 50%;
+        top: 40%;
+        margin-left: -300px;
+        overflow: visible;
+        user-select: none;
+        cursor: default;
+      }
+
+      #load div {
+        position: absolute;
+        width: 20px;
+        height: 36px;
+        opacity: 0;
+        font-family: Helvetica, Arial, sans-serif;
+        animation: move 2s linear infinite;
+        color: #35c4f0;
+        transform: rotate(180deg);
+      }
+
+      #load div:nth-child(2) { animation-delay: 0.2s; }
+      #load div:nth-child(3) { animation-delay: 0.4s; }
+      #load div:nth-child(4) { animation-delay: 0.6s; }
+      #load div:nth-child(5) { animation-delay: 0.8s; }
+      #load div:nth-child(6) { animation-delay: 1s; }
+      #load div:nth-child(7) { animation-delay: 1.2s; }
+      #load div:nth-child(8) { animation-delay: 1.4s; }
+      #load div:nth-child(9) { animation-delay: 1.6s; }
+
+      @keyframes move {
+        0% {
+          left: 0;
+          opacity: 0;
+        }
+        35% {
+          left: 41%;
+          transform: rotate(0deg);
+          opacity: 1;
+        }
+        65% {
+          left: 59%;
+          transform: rotate(0deg);
+          opacity: 1;
+        }
+        100% {
+          left: 100%;
+          transform: rotate(-180deg);
+          opacity: 0;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Custom animated loading text -->
+    <div id="load">
+      <div>İ</div>
+      <div>L</div>
+      <div>E</div>
+      <div>Ç</div>
+      <div>Z</div>
+      <div>K</div>
+      <div>V</div>
+      <div>R</div>
+      <div>A</div>
+      
+      <div>Z</div>
+    </div>
+    
+
+    <!-- Flutter app JS -->
+    <script src="main.dart.js" type="application/javascript"></script>
+
+    <!-- Service worker for Flutter -->
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("flutter-first-frame", function () {
+          navigator.serviceWorker.register("flutter_service_worker.js");
+        });
+      }
+    </script>
+
+    <!-- Optional: remove loading after 10 seconds -->
+    <script>
+      window.onload = function () {
+        setTimeout(function () {
+          var loadingIndicator = document.getElementById("loading_container");
+          if (loadingIndicator) {
+            loadingIndicator.remove();
+          }
+        }, 10000);
+      };
+    </script>
+
+    <!-- Firebase initialization -->
+    <script type="module">
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+      const firebaseConfig = {
+        apiKey: "REMOVED",
+        authDomain: "arvz-258ab.firebaseapp.com",
+        projectId: "arvz-258ab",
+        storageBucket: "arvz-258ab.firebasestorage.app",
+        messagingSenderId: "409138616769",
+        appId: "1:409138616769:web:dd59e16399f7e793b83740"
+      };
+
+      const app = initializeApp(firebaseConfig);
+      const db = getFirestore(app);
+     
+  // تسجيل مستخدم جديد
+ 
+    </script>
+  </body>
+</html>

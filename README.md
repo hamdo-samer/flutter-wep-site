@@ -1,16 +1,28 @@
-# arvz_celik
+# ARVZ Çelik Yapı · Flutter Web
 
-A new Flutter project.
+A responsive company portfolio built from Flutter widgets. The side panel presents contact details and company goals. The main area combines an introduction, project cards and recommendations.
 
-## Getting Started
+## Run in Chrome
 
-This project is a starting point for a Flutter application.
+Use Flutter with Dart 3.7.2 or a compatible newer 3.x release.
 
-A few resources to get you started if this is your first Flutter project:
+    flutter pub get
+    flutter run -d chrome
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+To build the web bundle, run `flutter build web`. Review the deployed page at desktop and phone widths. Check that project cards wrap and the contact links open the intended destinations.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Read the code
+
+| File | Role |
+| --- | --- |
+| [main.dart](lib/main.dart) | App entry point |
+| [responsive.dart](lib/responsive.dart) | Layout rules |
+| [Main section](lib/widgets/main/main_section.dart) | Page composition |
+| [Menu](lib/widgets/menu/) | Navigation and company details |
+| [Models](lib/models/) | Portfolio and recommendation content |
+
+The entry point renders a presentation site. Keep service credentials out of client builds. Google Fonts may need network access.
+
+## بالعربية
+
+واجهة تعريفية لشركة إنشاءات مبنية باستخدام Flutter. يمكن تعديل بيانات المشاريع والتوصيات في مجلد النماذج، وتخصيص عناصر العرض من مجلد الواجهات. يوجد أيضًا [إصدار مستقل بتقنيات الويب](https://github.com/hamdo-samer/construction-company-website).

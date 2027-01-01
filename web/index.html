@@ -13,7 +13,7 @@
     <link rel="apple-touch-icon" href="icons/Icon-192.png" />
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/assets/images/logo-02.jpeg" />
+    <link rel="icon" type="image/png" href="icons/Icon-192.png" />
 
     <title>ARVZ ÇELİK YAPI</title>
     <link rel="manifest" href="manifest.json" />
@@ -96,50 +96,11 @@
       
       <div>Z</div>
     </div>
-    
-
-    <!-- Flutter app JS -->
-    <script src="main.dart.js" type="application/javascript"></script>
-
-    <!-- Service worker for Flutter -->
     <script>
-      if ("serviceWorker" in navigator) {
-        window.addEventListener("flutter-first-frame", function () {
-          navigator.serviceWorker.register("flutter_service_worker.js");
-        });
-      }
+      window.addEventListener("flutter-first-frame", () => {
+        document.getElementById("load")?.remove();
+      }, { once: true });
     </script>
-
-    <!-- Optional: remove loading after 10 seconds -->
-    <script>
-      window.onload = function () {
-        setTimeout(function () {
-          var loadingIndicator = document.getElementById("loading_container");
-          if (loadingIndicator) {
-            loadingIndicator.remove();
-          }
-        }, 10000);
-      };
-    </script>
-
-    <!-- Firebase initialization -->
-    <script type="module">
-      import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-      import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-      const firebaseConfig = {
-        apiKey: "REMOVED",
-        authDomain: "arvz-258ab.firebaseapp.com",
-        projectId: "arvz-258ab",
-        storageBucket: "arvz-258ab.firebasestorage.app",
-        messagingSenderId: "409138616769",
-        appId: "1:409138616769:web:dd59e16399f7e793b83740"
-      };
-
-      const app = initializeApp(firebaseConfig);
-      const db = getFirestore(app);
-     
-  // تسجيل مستخدم جديد
- 
-    </script>
+    <script src="flutter_bootstrap.js" async></script>
   </body>
 </html>
